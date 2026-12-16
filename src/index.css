@@ -42,6 +42,8 @@
   }
 
   html {
+    /* 18px root instead of the browser default 16px: every rem-based text size grows ~12%. */
+    font-size: 112.5%;
     scroll-behavior: smooth;
   }
 
