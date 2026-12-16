@@ -3,4 +3,4 @@
  * (%SITE_URL%) for canonical, og:url and og:image, and vite derives the asset base from it,
  * so this is the only place the origin is written down.
  */
-export const siteUrl = "https://adijusting.github.io/portfolio/";
+export const siteUrl = "https://adijusting.github.io/";
