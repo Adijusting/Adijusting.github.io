@@ -25,10 +25,14 @@ export default function Hero() {
             </a>{" "}
             and applied ML pipelines.
           </p>
+          <p className="mt-3 text-[1.0625rem] font-bold text-cyan">
+            Seeking AI/ML internships · Graduating 2027 · Based in Patiala, India
+          </p>
           <div className="mt-7 flex flex-wrap gap-2">
             <Button href="#projects" variant="primary">
               View projects
             </Button>
+            <Button href="#resumes">Resume</Button>
             <Button href={links.github} external>
               GitHub
               <span className="visually-hidden"> (opens in a new tab)</span>

@@ -89,6 +89,7 @@ export const quickLinks: TileLink[] = [
 
 export const navSections = [
   { id: "top", label: "Home" },
+  { id: "resumes", label: "Resume" },
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },

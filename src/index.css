@@ -9,9 +9,9 @@
   --color-paper: #d6f0dd;
   --color-chrome: #0c120e;
   --color-panel: #0b110d;
-  --color-line: #2a3d2f;
-  --color-line-soft: #1b2a20;
-  --color-dim: #7e9a86;
+  --color-line: #46654f;
+  --color-line-soft: #2d4636;
+  --color-dim: #a2c1ac;
   --color-pink: #ffb765;
   --color-green: #7dff9e;
   --color-yellow: #ffd479;
@@ -23,13 +23,13 @@
 
 :root {
   --bg: #060907;
-  --bg-alt: #080d09;
+  --bg-alt: #0a1310;
   --panel: #0b110d;
   --panel-raised: #101812;
-  --line: #2a3d2f;
-  --line-soft: #1b2a20;
+  --line: #46654f;
+  --line-soft: #2d4636;
   --text: #d6f0dd;
-  --dim: #7e9a86;
+  --dim: #a2c1ac;
   --accent: #7dff9e;
   --accent-2: #ffd479;
   --accent-3: #9adfff;
@@ -254,7 +254,7 @@
     transition: border-color 150ms;
   }
   .card:hover {
-    border-color: #3d5a44;
+    border-color: #5e8a6b;
   }
   .card:hover .ascii-art {
     color: var(--accent);
@@ -385,7 +385,7 @@
   }
   .tile:hover {
     background: var(--panel-raised);
-    border-color: #3d5a44;
+    border-color: #5e8a6b;
   }
   .tile-label {
     color: var(--text);
@@ -520,7 +520,7 @@
     letter-spacing: 0;
     white-space: pre;
     margin: 0;
-    color: #8ab79b;
+    color: #9ec5ac;
     transition: color 150ms;
   }
 

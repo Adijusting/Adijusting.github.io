@@ -31,7 +31,7 @@ export default function App() {
         <section aria-label="Quick links" className="border-t border-line">
           <QuickLinks />
         </section>
-        <section aria-label="Resumes" className="border-t border-line">
+        <section id="resumes" aria-label="Resumes" className="border-t border-line">
           <Resumes />
         </section>
         <Projects />

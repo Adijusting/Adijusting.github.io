@@ -3,11 +3,11 @@
 Monochrome phosphor terminal look: near-black green page, ASCII-framed panels, bracket controls, and original ASCII art. Everything is drawn with text — no stock images and no decorative SVG.
 
 ## Structure
-Single scrolling page with no router. Sections run top to bottom: hero with its ASCII terminal illustration, quick links, resumes, projects, skills, experience, leadership, education, and contact last before the footer. The menubar links jump to `#top`, `#projects`, `#skills`, `#experience`, `#leadership`, `#education` and `#contact`, and highlights the section at the top of the viewport.
+Single scrolling page with no router. Sections run top to bottom: hero with its ASCII terminal illustration, quick links, resumes, projects, skills, experience, leadership, education, and contact last before the footer. The menubar links jump to `#top`, `#resumes`, `#projects`, `#skills`, `#experience`, `#leadership`, `#education` and `#contact`, and highlights the section at the top of the viewport.
 
 ## Tokens
-- `--bg: #060907` page, `--bg-alt: #080d09` banded sections, `--panel: #0b110d` cards, `--panel-raised: #101812` hover/menu
-- `--line: #2a3d2f` rules; `--text: #d6f0dd`; `--dim: #7e9a86` secondary text
+- `--bg: #060907` page, `--bg-alt: #0a1310` banded sections, `--panel: #0b110d` cards, `--panel-raised: #101812` hover/menu
+- `--line: #46654f` rules; `--text: #d6f0dd`; `--dim: #a2c1ac` secondary text
 - Accents: phosphor green `#7dff9e`, amber `#ffd479`, ice `#9adfff`
 - Fonts: "VT323" (monospace pixel terminal) for everything; "Press Start 2P" for h1/h2 only. Monospace is required so ASCII art lines up.
 - Zero radius, zero blur, no drop shadows. A 3px repeating scanline at ~2.6% opacity sits over the page background.
