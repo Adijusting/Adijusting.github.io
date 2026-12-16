@@ -1,4 +1,8 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+
+/* Only application markup contributes utilities; repo files (workflows, docs) do not. */
+@source "../index.html";
+@source "../src";
 
 @theme {
   --color-ink: #060907;
