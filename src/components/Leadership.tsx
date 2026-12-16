@@ -1,13 +1,14 @@
 import { leadership, volunteering } from "../data/portfolio";
 import Window from "./Window";
 import Reveal from "./Reveal";
+import Highlight from "./Highlight";
 
 export default function Leadership() {
   return (
     <section id="leadership" aria-labelledby="leadership-heading" className="section">
       <div className="container-site">
         <Reveal>
-          <p className="tag">{`$ whoami --roles`}</p>
+          <p className="tag tag-pink">{`$ whoami --roles`}</p>
           <h2 id="leadership-heading" className="mt-3">Leadership</h2>
         </Reveal>
         <div className="mt-8 grid gap-8 lg:grid-cols-2 lg:gap-x-16">
@@ -19,7 +20,9 @@ export default function Leadership() {
                 <p className="mt-0.5 text-[1rem] font-bold">{role.period}</p>
                 <ul className="sq-list mt-3 space-y-2 text-[1.125rem]">
                   {role.bullets.map((b, i) => (
-                    <li key={i}>{b}</li>
+                    <li key={i}>
+                      <Highlight text={b} />
+                    </li>
                   ))}
                 </ul>
               </Window>
@@ -28,7 +31,7 @@ export default function Leadership() {
         </div>
 
         <Reveal className="mt-16 lg:mt-14">
-          <p className="tag">{`$ ls ./community`}</p>
+          <p className="tag tag-pink">{`$ ls ./community`}</p>
           <h3 id="volunteering-heading" className="mt-3 text-[1.375rem] font-bold leading-snug">
             Volunteering
           </h3>

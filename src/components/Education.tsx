@@ -17,7 +17,9 @@ export default function Education() {
               <p className="mt-1 text-[1.125rem] font-bold">{education.location}</p>
               <p className="mt-2 text-[1.125rem]">{education.degree}</p>
               <p className="mt-0.5 text-[1rem] font-bold">{education.period}</p>
-              <p className="mt-1 text-[1.125rem]">CGPA: {education.cgpa}</p>
+              <p className="mt-1 text-[1.125rem]">
+                CGPA: <span className="hl hl-amber">{education.cgpa}</span>
+              </p>
             </Window>
           </Reveal>
           <Reveal>

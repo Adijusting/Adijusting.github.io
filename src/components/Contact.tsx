@@ -7,7 +7,7 @@ export default function Contact() {
     <section id="contact" aria-labelledby="contact-heading" className="section">
       <div className="container-site">
         <Reveal>
-          <p className="tag">{`$ mail -s "hello"`}</p>
+          <p className="tag tag-amber">{`$ mail -s "hello"`}</p>
           <h2 id="contact-heading" className="mt-3">
             Contact
           </h2>

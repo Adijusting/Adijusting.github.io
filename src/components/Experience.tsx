@@ -1,13 +1,14 @@
 import { experiences } from "../data/portfolio";
 import Window from "./Window";
 import Reveal from "./Reveal";
+import Highlight from "./Highlight";
 
 export default function Experience() {
   return (
     <section id="experience" aria-labelledby="experience-heading" className="section section-alt">
       <div className="container-site">
         <Reveal>
-          <p className="tag">{`$ cat work.log`}</p>
+          <p className="tag tag-amber">{`$ cat work.log`}</p>
           <h2 id="experience-heading" className="mt-3">Experience</h2>
         </Reveal>
         <div className="mt-8 grid gap-8 lg:grid-cols-2">
@@ -21,7 +22,9 @@ export default function Experience() {
                 </div>
                 <ul className="sq-list mt-4 space-y-2 text-[1.125rem]">
                   {role.bullets.map((b, i) => (
-                    <li key={i}>{b}</li>
+                    <li key={i}>
+                      <Highlight text={b} />
+                    </li>
                   ))}
                 </ul>
               </Window>

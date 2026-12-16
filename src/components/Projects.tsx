@@ -4,6 +4,7 @@ import Button from "./Button";
 import Chip from "./Chip";
 import ProjectBanner from "./ProjectBanner";
 import Reveal from "./Reveal";
+import Highlight from "./Highlight";
 
 export default function Projects() {
   return (
@@ -21,7 +22,9 @@ export default function Projects() {
                 <div className="px-5 py-4">
                   <ul className="sq-list space-y-2 text-[1.125rem]">
                     {p.bullets.map((b, i) => (
-                      <li key={i}>{b}</li>
+                      <li key={i}>
+                        <Highlight text={b} />
+                      </li>
                     ))}
                   </ul>
                   <div className="mt-4 flex flex-wrap gap-1.5">

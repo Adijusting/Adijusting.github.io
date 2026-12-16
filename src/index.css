@@ -565,3 +565,23 @@
   color: var(--accent);
   letter-spacing: 0.02em;
 }
+.tag-cyan {
+  color: var(--accent-3);
+}
+.tag-amber {
+  color: var(--accent-2);
+}
+.tag-pink {
+  color: var(--color-pink);
+}
+
+/* highlighted details inside body text: metrics and counts */
+.hl {
+  font-weight: 700;
+}
+.hl-amber {
+  color: var(--accent-2);
+}
+.hl-cyan {
+  color: var(--accent-3);
+}
