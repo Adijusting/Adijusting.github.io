@@ -1,20 +1,18 @@
 import { useEffect, useRef, useState } from "react";
-import { NavLink, Link } from "react-router-dom";
 import { navSections } from "../data/portfolio";
 
-const routeOf = (id: string) => (id === "top" ? "/" : `/${id}`);
-
-/** ASCII wordmark that links home. */
+/** ASCII wordmark that scrolls back to the top of the page. */
 function Logo() {
   return (
-    <Link to="/" aria-label="Aditya Deshpande — home" className="ascii-brand">
+    <a href="#top" aria-label="Aditya Deshpande — back to top" className="ascii-brand">
       <span aria-hidden="true">[AD]</span>
-    </Link>
+    </a>
   );
 }
 
 export default function MenuBar() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState(navSections[0].id);
   const navRef = useRef<HTMLElement>(null);
 
   // Close the mobile menu on Escape or outside click.
@@ -34,6 +32,31 @@ export default function MenuBar() {
     };
   }, [open]);
 
+  // Highlight the section that has reached the top of the viewport.
+  useEffect(() => {
+    const onScroll = () => {
+      const line = 96;
+      let current = navSections[0].id;
+      for (const s of navSections) {
+        const el = document.getElementById(s.id);
+        if (el && el.getBoundingClientRect().top <= line) current = s.id;
+      }
+      const doc = document.documentElement;
+      // At the very bottom the short last section may never reach the top line.
+      if (window.innerHeight + window.scrollY >= doc.scrollHeight - 2) {
+        current = navSections[navSections.length - 1].id;
+      }
+      setActive(current);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, []);
+
   return (
     <header className="menubar">
       <nav
@@ -45,13 +68,13 @@ export default function MenuBar() {
         <ul className="hidden items-center gap-1 md:flex">
           {navSections.map((s) => (
             <li key={s.id}>
-              <NavLink
-                to={routeOf(s.id)}
-                end={s.id === "top"}
-                className={({ isActive }) => `menubar-link${isActive ? " active" : ""}`}
+              <a
+                href={`#${s.id}`}
+                aria-current={active === s.id ? "location" : undefined}
+                className={`menubar-link${active === s.id ? " active" : ""}`}
               >
                 {s.label}
-              </NavLink>
+              </a>
             </li>
           ))}
         </ul>
@@ -72,14 +95,14 @@ export default function MenuBar() {
             <ul>
               {navSections.map((s) => (
                 <li key={s.id}>
-                  <NavLink
-                    to={routeOf(s.id)}
-                    end={s.id === "top"}
-                    className={({ isActive }) => `menubar-link block w-full px-3 py-2.5${isActive ? " active" : ""}`}
+                  <a
+                    href={`#${s.id}`}
+                    aria-current={active === s.id ? "location" : undefined}
+                    className={`menubar-link block w-full px-3 py-2.5${active === s.id ? " active" : ""}`}
                     onClick={() => setOpen(false)}
                   >
                     {s.label}
-                  </NavLink>
+                  </a>
                 </li>
               ))}
             </ul>

@@ -3,7 +3,7 @@
 Monochrome phosphor terminal look: near-black green page, ASCII-framed panels, bracket controls, and original ASCII art. Everything is drawn with text — no stock images and no decorative SVG.
 
 ## Structure
-Multi-page React Router app (`HashRouter` — portable on any static host). Home (`#/`) holds the hero, its ASCII terminal illustration and quick-link rows; each section is its own page: `#/projects`, `#/skills`, `#/experience`, `#/leadership`, `#/education`, `#/contact`. The menubar is tab navigation; unknown routes fall back to Home.
+Single scrolling page with no router. Sections run top to bottom: hero with its ASCII terminal illustration, quick links, resumes, projects, skills, experience, leadership, education, and contact last before the footer. The menubar links jump to `#top`, `#projects`, `#skills`, `#experience`, `#leadership`, `#education` and `#contact`, and highlights the section at the top of the viewport.
 
 ## Tokens
 - `--bg: #060907` page, `--bg-alt: #080d09` banded sections, `--panel: #0b110d` cards, `--panel-raised: #101812` hover/menu
@@ -13,7 +13,7 @@ Multi-page React Router app (`HashRouter` — portable on any static host). Home
 - Zero radius, zero blur, no drop shadows. A 3px repeating scanline at ~2.6% opacity sits over the page background.
 
 ## Components
-- **MenuBar** — sticky terminal bar, thin bottom rule. `[AD]` wordmark, links prefixed `·` and `>` for the active route; mobile toggle reads `[menu]` / `[x]`.
+- **MenuBar** — sticky terminal bar, thin bottom rule. `[AD]` wordmark, links prefixed `·` and `>` for the active section; mobile toggle reads `[menu]` / `[x]`.
 - **Window (card)** — 1px border with a header strip reading `+-- TITLE ---------`, dashed rule under the header. Hover brightens the border and lifts the ASCII art from dim to green.
 - **Button** — bracketed `[ label ]`: primary is a solid green block with dark text, secondary is dim text that turns green on hover.
 - **Chip** — `[ item ]` in dim text, no box; brightens on hover.

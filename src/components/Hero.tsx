@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { links, hero } from "../data/portfolio";
 import Button from "./Button";
 import CopyEmailButton from "./CopyEmailButton";
@@ -21,13 +20,13 @@ export default function Hero() {
           </h1>
           <p className="mt-5 max-w-md text-[1.125rem] leading-relaxed text-dim">
             I&apos;m a Robotics and AI student at TIET building{" "}
-            <Link to="/projects" className="u-link">
+            <a href="#projects" className="u-link">
               RAG systems
-            </Link>{" "}
+            </a>{" "}
             and applied ML pipelines.
           </p>
           <div className="mt-7 flex flex-wrap gap-2">
-            <Button to="/projects" variant="primary">
+            <Button href="#projects" variant="primary">
               View projects
             </Button>
             <Button href={links.github} external>

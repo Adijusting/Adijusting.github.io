@@ -52,9 +52,9 @@ export interface ResumeFile {
 
 export interface TileLink {
   label: string;
-  /** Route path on this site (quick links) or external URL (contact tiles). */
+  /** External URL (contact tiles). */
   href?: string;
-  /** Route segment for quick links, e.g. "projects". */
+  /** Section id on this page for quick links, e.g. "projects". */
   id?: string;
   value?: string;
 }

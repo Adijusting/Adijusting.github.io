@@ -45,6 +45,11 @@
     scroll-behavior: smooth;
   }
 
+  /* Anchor targets land just below the sticky menubar. */
+  section[id] {
+    scroll-margin-top: 3.5rem;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
@@ -134,7 +139,7 @@
   #main:focus-visible {
     outline: none;
   }
-  /* Route changes focus the page heading; the new content is the visual cue here. */
+  /* Headings can receive focus after anchor navigation; the outline adds noise there. */
   #main h1:focus,
   #main h2:focus {
     outline: none;

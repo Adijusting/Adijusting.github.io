@@ -1,6 +1,6 @@
 /**
- * First focusable element on the page. The click is intercepted because the app
- * uses HashRouter: following "#main" would be read as a route change.
+ * First focusable element on the page: moves focus and scrolls past the menubar
+ * without putting "#main" in the address bar.
  */
 export default function SkipLink() {
   return (

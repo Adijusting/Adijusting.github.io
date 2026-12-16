@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 import { quickLinks } from "../data/portfolio";
 
 export default function QuickLinks() {
@@ -8,13 +7,13 @@ export default function QuickLinks() {
       <h2 className="mt-3">Quick links</h2>
       <div className="tiles tiles-4 mt-6">
         {quickLinks.map((tile) => (
-          <Link key={tile.label} to={`/${tile.id}`} className="tile">
+          <a key={tile.label} href={`#${tile.id}`} className="tile">
             <span className="tile-label">{tile.label}</span>
             <span className="tile-leader" aria-hidden="true" />
             <span className="tile-arrow" aria-hidden="true">
               -&gt;
             </span>
-          </Link>
+          </a>
         ))}
       </div>
     </div>
