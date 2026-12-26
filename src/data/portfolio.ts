@@ -160,43 +160,14 @@ export const projects: Project[] = [
 ];
 
 export const skillRows: SkillRow[] = [
-  { category: "Languages", items: ["Python (Advanced)", "C++", "MATLAB"] },
-  {
-    category: "ML / DL",
-    items: ["PyTorch", "TensorFlow", "Scikit-Learn", "XGBoost", "Deep Learning", "1D-CNN", "SMOTE", "OpenCV"],
-  },
+  { category: "Languages", items: ["Python", "SQL"] },
+  { category: "ML / DL", items: ["PyTorch", "Scikit-Learn", "XGBoost", "SMOTE"] },
   {
     category: "NLP & GenAI",
-    items: [
-      "Generative AI",
-      "RAG",
-      "LangChain",
-      "OpenAI API",
-      "Model Context Protocol (MCP)",
-      "Sentence Transformers",
-      "Prompt Engineering",
-      "Neo4j",
-    ],
+    items: ["RAG", "Hugging Face", "Ollama", "Qdrant", "FlashRank"],
   },
-  {
-    category: "Data",
-    items: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "EDA", "Data Science", "Data Visualisation"],
-  },
-  { category: "MLOps & Cloud", items: ["FastAPI", "Docker", "AWS (EC2, S3)", "REST APIs"] },
-  {
-    category: "Robotics",
-    items: ["ROS 2", "NVIDIA Jetson", "TensorRT", "ONNX", "Real-Time Inference", "Autonomous Systems"],
-  },
-  { category: "Dev Tools", items: ["Git", "Linux", "Bash"] },
-  {
-    category: "Leadership",
-    items: [
-      "Team Leadership",
-      "Event Management",
-      "Cross-Functional Collaboration",
-      "Public Speaking",
-    ],
-  },
+  { category: "Data", items: ["Pandas", "NumPy", "Matplotlib", "EDA"] },
+  { category: "MLOps & Cloud", items: ["FastAPI", "AWS S3 (basics)"] },
 ];
 
 export const experiences: Role[] = [
