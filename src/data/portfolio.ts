@@ -119,9 +119,9 @@ export const projects: Project[] = [
     featured: true,
     tags: ["Python", "FastAPI", "Qdrant", "Ollama", "React"],
     bullets: [
-      "Local-first RAG platform (FastAPI, Qdrant, Ollama with Llama 3.2) for querying multiple PDFs with no API cost and full data privacy.",
+      "Local-first RAG platform (FastAPI, Qdrant, Ollama with Llama 3.2) for querying multiple PDFs, running local generation by default with no API key.",
       "Two-stage hybrid retrieval: dense and sparse embeddings fused with Reciprocal Rank Fusion, then reranked with a FlashRank cross-encoder.",
-      "Visual PDF citation engine (PyMuPDF) and an evaluation harness tracking Hit@k and MRR to benchmark retrieval accuracy.",
+      "Page-level citations with a visual PDF highlighter (PyMuPDF), plus an evaluation harness tracking Hit@k and MRR on a small synthetic corpus.",
     ],
     repoUrl: "https://github.com/Adijusting/DocuMind",
   },
@@ -137,24 +137,13 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/Adijusting/PINN_Project",
   },
   {
-    slug: "neural-network-from-scratch",
-    title: "Neural Network from Scratch",
-    banner: "network",
-    tags: ["Python", "NumPy", "Scikit-Learn", "Pandas", "SMOTE", "Jupyter"],
-    bullets: [
-      "Implementation of a neural network from scratch.",
-      "Applied to credit card fraud detection with Scikit-Learn and Pandas, applying SMOTE.",
-    ],
-    repoUrl: "https://github.com/Adijusting/neural_network",
-  },
-  {
     slug: "d2c-consumer-behavior",
     title: "Consumer Behavior Analysis: D2C Repeat Purchase Drivers",
     banner: "survey",
     tags: ["Python", "Pandas", "Statistical Testing", "Customer Segmentation", "Market Research"],
     bullets: [
       "Led an independent consumer research study for a D2C personal care brand with 120+ respondents, identifying repeat-purchase drivers through statistical testing and customer segmentation.",
-      "Delivered a 3-point retention strategy (loyalty tiers, targeted discounting) projected to lift repeat purchases by up to 20%, via a stakeholder-ready report and deck.",
+      "Delivered a 3-point retention strategy (loyalty tiers, targeted discounting) via a stakeholder-ready report and deck.",
     ],
   },
 ];
@@ -210,7 +199,7 @@ export const leadership: LeadershipEntry[] = [
     short: "General Secretary · PWS",
     period: "Aug 2025 – Aug 2026",
     summary:
-      "Led a 150-member society, rising from Core Member; organised 3 large-scale events and cut event preparation lead time by 60%.",
+      "Led a 150-member society, rising from Core Member; organised 3 large-scale events and cut event preparation lead time by 60% with standardised planning frameworks.",
   },
   {
     title: "General Secretary",
