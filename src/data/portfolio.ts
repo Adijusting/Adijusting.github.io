@@ -25,7 +25,8 @@ export interface LeadershipEntry {
   org: string;
   short: string;
   period: string;
-  bullets: string[];
+  /** One short line of detail, shown under the role. */
+  summary: string;
 }
 
 export interface Certification {
@@ -105,7 +106,7 @@ export const projects: Project[] = [
     tags: ["Python", "PyTorch", "Hugging Face", "PEFT", "bitsandbytes", "Gradio"],
     bullets: [
       "Fine-tuned Qwen2.5-1.5B-Instruct with 4-bit QLoRA (1.18% trainable parameters) on 2,500 schema-grouped Text-to-SQL examples using a single free-tier T4 GPU.",
-      "Improved unseen-schema Exact Match from 12.8% (zero-shot) to 64.4%, a +15.2 pp gain over a 3-shot baseline, with 95.2% SQLite execution validity.",
+      "Improved unseen-schema Exact Match from 12.8% (zero-shot) to 64.4% (fine-tuned), a +15.2 pp gain over the 3-shot base model (49.2%), with 95.2% SQLite execution validity.",
       "Performed categorized error analysis and deployed a live Gradio demo on Hugging Face Spaces.",
     ],
     repoUrl: "https://github.com/Adijusting/QLoRA-Finetuning-for-Text-to-SQL",
@@ -237,27 +238,23 @@ export const leadership: LeadershipEntry[] = [
     org: "Paryawaran Welfare Society (PWS)",
     short: "General Secretary · PWS",
     period: "Aug 2025 – Aug 2026",
-    bullets: [
-      "Led a 150-member society, rising from Core Member; organised 3 large-scale events (2 sustainability carnivals, 1 environmental awareness hackathon) through end-to-end planning and stakeholder coordination.",
-      "As Overall Event Coordinator, delivered ECONGIMA (logistics, vendors, volunteers) within budget; as Event Management Head, cut event preparation lead time by 60% with standardised planning frameworks.",
-    ],
+    summary:
+      "Led a 150-member society, rising from Core Member; organised 3 large-scale events and cut event preparation lead time by 60%.",
   },
   {
     title: "General Secretary",
     org: "Mecivions (Research Society)",
     short: "General Secretary · Mecivions",
     period: "Jan 2026 – Aug 2026",
-    bullets: [
-      "Founding General Secretary of a multidisciplinary research society (Mechanical, Mechatronics, Robotics & AI, Civil); onboarded 120+ members and launched 5 initiatives in the first quarter.",
-      "Volunteered in organising a nationwide research conference at Thapar University (April 2026), coordinating logistics and participant engagement.",
-    ],
+    summary:
+      "Founding General Secretary of a multidisciplinary research society; onboarded 120+ members and launched 5 initiatives.",
   },
   {
     title: "Deputy PR & Content Head",
     org: "Saturnalia 51",
     short: "Deputy PR & Content Head · Saturnalia 51",
     period: "Aug 2026 – Dec 2026",
-    bullets: ["Led a 50-student team running campus-wide PR campaigns, gathering crowds for all 3 pre-events."],
+    summary: "Led a 50-student team running campus-wide PR campaigns for all 3 pre-events.",
   },
 ];
 
