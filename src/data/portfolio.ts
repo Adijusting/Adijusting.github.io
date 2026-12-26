@@ -279,11 +279,6 @@ export const contact = {
       value: email,
     },
     {
-      label: "Phone",
-      href: "tel:+917030392610",
-      value: "+91 70303 92610",
-    },
-    {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/aditya-deshpande-ml",
       value: "linkedin.com/in/aditya-deshpande-ml",
