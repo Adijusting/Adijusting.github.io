@@ -2,7 +2,7 @@ import { quickLinks } from "../data/portfolio";
 
 export default function QuickLinks() {
   return (
-    <div className="container-site pb-14 pt-10">
+    <div className="container-site py-12 md:py-16">
       <p className="tag">{`$ cd ~/`}</p>
       <h2 className="mt-3">Quick links</h2>
       <div className="tiles tiles-4 mt-6">

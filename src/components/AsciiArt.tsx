@@ -20,17 +20,6 @@ const heroArt = String.raw`
 `;
 
 const banners: Record<Project["banner"], string> = {
-  graph: String.raw`
-   [paper]                [paper]
-       \                    /
-        \                  /
-   [paper] --- [ Neo4j ] --- [paper]
-        /          |           \
-       /           |            \
-   [paper]     [ cypher ]     [paper]
-                     |
-                  [ answer ]
-`,
   documents: String.raw`
     .--------.    .--------.
    /        /|   /        /|
@@ -76,16 +65,6 @@ const banners: Record<Project["banner"], string> = {
           \             /
            \           /
         [ segments ] --> [ retain ]
-`,
-  trend: String.raw`
-   |
-   |                o
-   |             o /
-   |          o /
-   |       o /
-   |    o /
-   +--o------------------> time
-      2023  2024  2025
 `,
 };
 

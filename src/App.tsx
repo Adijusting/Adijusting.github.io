@@ -28,13 +28,13 @@ export default function App() {
       <MenuBar />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Projects />
         <section aria-label="Quick links" className="border-t border-line">
           <QuickLinks />
         </section>
         <section id="resumes" aria-label="Resumes" className="border-t border-line">
           <Resumes />
         </section>
-        <Projects />
         <Skills />
         <Experience />
         <Leadership />

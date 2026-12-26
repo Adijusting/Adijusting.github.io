@@ -1,6 +1,5 @@
 import { links, hero } from "../data/portfolio";
 import Button from "./Button";
-import CopyEmailButton from "./CopyEmailButton";
 import HeroIllustration from "./HeroIllustration";
 
 export default function Hero() {
@@ -18,7 +17,7 @@ export default function Hero() {
             <span className="text-green">{hero.h1Line2}</span>
             <span className="visually-hidden"> Deshpande</span>
           </h1>
-          <p className="mt-5 max-w-md text-[1.125rem] leading-relaxed text-dim">
+          <p className="mt-5 max-w-md text-[1.125rem] leading-relaxed">
             I&apos;m a Robotics and AI student at TIET building{" "}
             <a href="#projects" className="u-link">
               RAG systems
@@ -37,15 +36,6 @@ export default function Hero() {
               GitHub
               <span className="visually-hidden"> (opens in a new tab)</span>
             </Button>
-            <Button href={links.linkedin} external>
-              LinkedIn
-              <span className="visually-hidden"> (opens in a new tab)</span>
-            </Button>
-            <Button href={links.emailCompose} external>
-              Mail
-              <span className="visually-hidden"> (opens a Gmail compose window in a new tab)</span>
-            </Button>
-            <CopyEmailButton />
           </div>
         </div>
         <div className="order-first flex justify-center min-[640px]:order-none min-[640px]:block lg:justify-self-end">

@@ -13,7 +13,7 @@ export default function Contact() {
           </h2>
         </Reveal>
         <Reveal>
-          <p className="mt-4 max-w-lg text-[1.125rem] leading-relaxed text-dim">{contact.line}</p>
+          <p className="mt-4 max-w-lg text-[1.125rem] leading-relaxed">{contact.line}</p>
         </Reveal>
         <Reveal className="mt-7">
           <div className="tiles tiles-3">
