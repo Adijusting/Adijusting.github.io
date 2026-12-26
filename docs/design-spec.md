@@ -5,7 +5,9 @@ Monochrome phosphor terminal look: near-black green page, ASCII-framed panels, b
 ## Structure
 Single scrolling page with no router. Sections run top to bottom: hero with its ASCII terminal illustration, projects, quick links, resume, skills, experience, leadership, education, and contact last before the footer. The menubar links jump to `#top`, `#projects`, `#resumes`, `#skills`, `#experience`, `#leadership`, `#education` and `#contact`, and highlights the section at the top of the viewport.
 
-The hero has three buttons: View projects, Resume and GitHub. LinkedIn and email live in the contact section. Projects shows two large featured cards (Text-to-SQL QLoRA Fine-Tuning with its headline stat block, and DocuMind) followed by a compact “Other work” list. The resume section shows only the AI/ML resume. Leadership is a one-line row per role (title, organisation, dates); there is no volunteering section.
+The hero has three buttons: View projects, Resume and GitHub. LinkedIn and email live in the contact section. Projects shows two large featured cards (Text-to-SQL QLoRA Fine-Tuning with its headline stat block, and DocuMind) followed by a compact “Other work” list. The resume section shows only the AI/ML resume. There is no volunteering section.
+
+The leadership section is a ruled list with one row per role. On desktop each role has a single header line with the title, organisation and dates on the left and right, followed by one short `>` detail line; the Paryawaran Welfare Society detail line includes the 60% event lead-time cut. On phones the header keeps the title and dates on one line, the organisation drops to its own line, and the detail line wraps naturally. The detail text lives in the `summary` field of each leadership entry in `src/data/portfolio.ts` and is rendered through the metric highlight.
 
 ## Tokens
 - `--bg: #060907` page, `--bg-alt: #0a1310` banded sections, `--panel: #0b110d` cards, `--panel-raised: #101812` hover/menu
