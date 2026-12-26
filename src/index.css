@@ -586,6 +586,13 @@
   color: var(--dim);
   letter-spacing: 0.14em;
   text-transform: uppercase;
+  text-wrap: balance;
+}
+@media (max-width: 480px) {
+  .hero-tag {
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+  }
 }
 
 /* terminal prompt used by page headers */
